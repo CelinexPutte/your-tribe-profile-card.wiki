@@ -1,4 +1,4 @@
-# CSS Basics
+06-09-2022
 
 2 CSS selectoren:
 * Universal element (*) kan je gebruiken om iets aan te passen in het gehele document.
