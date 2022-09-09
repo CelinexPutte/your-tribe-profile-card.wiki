@@ -27,4 +27,8 @@ Dit was de laatste schets die ik heb gemaakt:
 # Bouwen
 Ik ben begonnen met het bewerken van het voorbeeld. Nadat ik de kleuren en de tekst had aangepast, kwam ik er achter dat ik heel veel niet snapte uit de code. Voor versie 2 heb ik alles wat ik niet begreep verwijderd en ook nog wat toegevoegd aan het idee ten opzichte van mijn laatste schets. Vanaf dit punt heb ik veel moeten vragen om te kunnen uitwerken wat mijn idee was. Ook naar aanleiding van feedback heb ik nog wat aanpassingen gedaan. Uiteindelijk is alles gelukt en ben ik tevreden met het resultaat.
 
+# Integreren
+Elke dag (na het aanpassen van de code) heb ik mijn opdracht gecommit en gepushed naar GitHub.
 
+# Testen
+Bij bijna elke aanpassing die ik maakte in de code, keek ik in de browser of het werkte. Op deze manier had ik snel door of iets werkte of niet.
