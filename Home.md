@@ -19,6 +19,7 @@ Na de talk over visuele hiërarchie moesten we 8 schetsen maken:
 ![20220907_125253](https://user-images.githubusercontent.com/112859814/189334809-a6a60756-6b25-4331-952d-aa07a5e16913.jpg)
 ![20220907_125313](https://user-images.githubusercontent.com/112859814/189334815-060d3712-12ff-473e-8620-0e5515dd3803.jpg)
 ![20220907_125346](https://user-images.githubusercontent.com/112859814/189334816-395bcae1-f8b2-4459-b6ab-140a65bb33e3.jpg)
+(Uitleg per schets staat op de pagina 'Visual Interface Design')
 
 Dit was de laatste schets die ik heb gemaakt:
 
