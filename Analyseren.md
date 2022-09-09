@@ -1,0 +1,1 @@
+In deze fase heb ik de opdracht goed doorgelezen.
