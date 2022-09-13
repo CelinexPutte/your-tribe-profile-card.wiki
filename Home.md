@@ -32,4 +32,4 @@ Ik ben begonnen met het bewerken van het voorbeeld. Nadat ik de kleuren en de te
 Elke dag (na het aanpassen van de code) heb ik mijn opdracht gecommit en gepushed naar GitHub.
 
 # Testen
-Bij bijna elke aanpassing die ik maakte in de code, keek ik in de browser of het werkte. Op deze manier had ik snel door of iets werkte of niet.
+Bij bijna elke aanpassing die ik maakte in de code, keek ik in de browser of het werkte. Op deze manier had ik snel door of iets werkte of niet. Na een week merkte ik dat de link van mijn e-mailadres niet goed werkte. Deze heb ik daarna aangepast.
